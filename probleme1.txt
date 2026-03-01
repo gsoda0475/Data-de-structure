@@ -1,0 +1,21 @@
+Fonction Element-distincts(ensemble , ensemble: reel) : retourne typeretour
+Début
+    soome = 0
+    Pour (chaque elem dans ensemble1 ) Faire
+        si (elem nom dans ensemble2) Alors
+
+        somme <- somme + elem
+
+    Finsi
+
+Finfaire
+
+Pour (chaque elem dans ensemble2 ) Faire
+        si (elem nom dans ensemble1) Alors
+
+        somme <- somme + elem
+    
+    retourne somme
+Fin
+
+
